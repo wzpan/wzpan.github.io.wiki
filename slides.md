@@ -7,4 +7,4 @@
 | 开源禅史 | http://www.hahack.com/slides/zen-history/   | ![](http://www.hahack.com/images/zen-history/feature.png)
 | 网工修炼之道 | http://www.hahack.com/slides/clumsy-web-worker/ | ![](http://www.hahack.com/images/clumsy-web-worker/feature.png) |
 | Learn Linux Programming the Recursive Way | http://www.hahack.com/slides/learn-linux-programming-the-recursive-way/ | ![](http://www.hahack.com/images/learn-linux-programming-the-recursive-way/workshop.png) |
-| Pascal系列教程 | http://ishare.iask.sina.com.cn/f/22765316.html | | ![](http://onmw7y6f4.bkt.clouddn.com/pascal-teaching.png) |
+| Pascal系列教程 | http://ishare.iask.sina.com.cn/f/22765316.html | ![](http://onmw7y6f4.bkt.clouddn.com/pascal-teaching.png) |
