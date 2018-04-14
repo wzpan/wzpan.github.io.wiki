@@ -4,11 +4,11 @@
 
 | 标题 | 地址 | 截图 |
 | ---- | ---- | ---- |
-| 开源禅史 | http://www.hahack.com/slides/zen-history/   | ![690x145](http://www.hahack.com/images/zen-history/feature.png)
-| 网工修炼之道 | http://www.hahack.com/slides/clumsy-web-worker/ | ![](http://www.hahack.com/images/clumsy-web-worker/feature.png) |
-| Learn Linux Programming the Recursive Way | http://www.hahack.com/slides/learn-linux-programming-the-recursive-way/ | ![](http://www.hahack.com/images/learn-linux-programming-the-recursive-way/workshop.png) |
-| Pascal系列教程 | http://ishare.iask.sina.com.cn/f/22765316.html | ![](http://onmw7y6f4.bkt.clouddn.com/pascal-teaching.png) |
-| HBase杂谈 | https://wenku.baidu.com/view/26106d29b4daa58da0114a3c.html | ![](http://onmw7y6f4.bkt.clouddn.com/hbase-talk.png) |
+| 开源禅史 | http://t.cn/RIq19Yc   | ![](http://www.hahack.com/images/zen-history/feature.png)
+| 网工修炼之道 | http://t.cn/Rf9TGeQ | ![](http://www.hahack.com/images/clumsy-web-worker/feature.png) |
+| Learn Linux Programming the Recursive Way | http://t.cn/RmW4Cnr | ![](http://www.hahack.com/images/learn-linux-programming-the-recursive-way/workshop.png) |
+| Pascal系列教程 | http://t.cn/z0ds0A3 | ![](http://onmw7y6f4.bkt.clouddn.com/pascal-teaching.png) |
+| HBase杂谈 | http://t.cn/RmW4WVz | ![](http://onmw7y6f4.bkt.clouddn.com/hbase-talk.png) |
 
 还有一些和 LaTeX 相关的作品和笔记：
 
