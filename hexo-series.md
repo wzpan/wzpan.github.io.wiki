@@ -27,6 +27,12 @@
 | ---- | ---- | ----- |
 | [hexo-tag-bootstrap](https://github.com/wzpan/hexo-tag-bootstrap) | Bootstrap tag plugins for Freemind. | [From Ruhoh to Hexo](http://www.hahack.com/codes/from-ruhoh-to-hexo/#tag-plugins) |
 
+## 评论
+
+| 项目 | 描述 | 相关文章 |
+| ---- | ---- | ----- |
+| [comment.js](https://wzpan.github.io/comment.js) | A tiny comment system based on Github issue comments. | [Comment.js：一个纯JS实现的静态站点评论系统](http://www.hahack.com/codes/comment-js/) |
+
 ## 其他
 
 | 项目 | 描述 | 相关文章 |
