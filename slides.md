@@ -9,6 +9,7 @@
 | Learn Linux Programming the Recursive Way | http://t.cn/RmW4Cnr | ![](http://www.hahack.com/images/learn-linux-programming-the-recursive-way/workshop.png) |
 | Pascal系列教程 | http://t.cn/z0ds0A3 | ![](http://onmw7y6f4.bkt.clouddn.com/pascal-teaching.png) |
 | HBase杂谈 | http://t.cn/RmW4WVz | ![](http://onmw7y6f4.bkt.clouddn.com/hbase-talk.png) |
+| 毕设slides | https://pan.baidu.com/s/1nt2x8md | http://onmw7y6f4.bkt.clouddn.com/QQ20180929-004310@2x.png |
 
 还有一些和 LaTeX 相关的作品和笔记：
 
